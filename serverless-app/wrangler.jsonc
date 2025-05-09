@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "serverless-app",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-05-08",
+  // "compatibility_flags": [
+  //   "nodejs_compat"
+  // ],
+  "vars": {
+    "DATABASE_URL": "prisma://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcGlfa2V5IjoiNDgyOWE2MTItNmE2MS00YTA3LWFkMWQtNWMwNGY0YTI3MzQyIiwidGVuYW50X2lkIjoiY2NlZTllZmE0ODNlYTY5YTNiZDAwYmU2NmY1MmZhOTdlMmVkZDU3NDA5ZTRkMjBhODllMzQ0MTNiYTA0NmNhMCIsImludGVybmFsX3NlY3JldCI6ImE5MzRjNDBlLTgwNjItNDQxNC1iNzQzLTgxYmU1ZTcyMTJlNiJ9.YuNU7HW9wBQFWLzUXKKpT0yRCBf9o0-xFp2Z-SAFD5s"
+  },
+  // "kv_namespaces": [
+  //   {
+  //     "binding": "MY_KV_NAMESPACE",
+  //     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  //   }
+  // ],
+  // "r2_buckets": [
+  //   {
+  //     "binding": "MY_BUCKET",
+  //     "bucket_name": "my-bucket"
+  //   }
+  // ],
+  // "d1_databases": [
+  //   {
+  //     "binding": "MY_DB",
+  //     "database_name": "my-database",
+  //     "database_id": ""
+  //   }
+  // ],
+  // "ai": {
+  //   "binding": "AI"
+  // },
+  // "observability": {
+  //   "enabled": true,
+  //   "head_sampling_rate": 1
+  // }
+}
